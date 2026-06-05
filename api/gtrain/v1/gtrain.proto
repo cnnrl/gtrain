@@ -1,0 +1,25 @@
+syntax = "proto3";
+package gtrain.v1;
+
+option go_package = "internal/gen/gtrain/v1";
+
+service GtrainService {
+  rpc ProviderApply(ProviderApplyRequest) returns (ProviderApplyResponse) {}
+  rpc ConsumerApply(ConsumerApplyRequest) returns (ConsumerApplyResponse) {}
+}
+
+message ProviderApplyRequest {
+  string prov_app_req = 1;
+}
+
+message ProviderApplyResponse {
+  string prov_app_res = 1;
+}
+
+message ConsumerApplyRequest {
+  string cons_app_req = 1;
+}
+
+message ConsumerApplyResponse {
+  string cons_app_req = 1;
+}
